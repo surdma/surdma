@@ -1,24 +1,29 @@
-## Sodiq Oladejo (Surdma)
+## Sodiq Oladejo
 
-Software engineer in Lagos. I mostly work on backend services, APIs and real-time systems: the parts of a product that have to keep working when a connection drops or a service fails.
+Backend and AI Systems Engineer working in Python and TypeScript. I build the parts of software that still have to hold up under bad networks, strict security boundaries, and unpredictable model outputs.
 
-I'm Chief Architecture Officer / VP Engineering at MilliHub, where I work on SabiGo (the platform behind Sabi Ride) and AEKO. I'm also the technical founder of Relvor Limited.
+### What I build
 
-### Things I've worked on
+- **Real-time & geospatial backends:** PostGIS proximity matching, Redis state layers, WebSocket reconnection with message acknowledgements, and fallback push delivery so live dispatch does not drop updates.
+- **Bounded AI & LLM systems:** Multi-step LangGraph, LangChain, and Vercel AI SDK agents with strict tool schemas, token/step/time budgets, human-in-the-loop approval gates, and low-evidence abstention instead of silent hallucinations.
+- **Payment & ledger infrastructure:** Checkout flows, order lifecycles, refunds, payouts, and double-entry financial records across Paystack and Flutterwave, backed by PostgreSQL and automated Playwright/Pytest verification.
+- **Security & encrypted data pipelines:** End-to-end encryption using AWS KMS and per-user AES-256-GCM keys, role-based access control, and strict per-user data isolation.
+- **Async processing & data extraction:** High-throughput background queues with BullMQ, Celery, and RabbitMQ, plus FastAPI OCR pipelines that turn raw documents into structured, validated records.
 
-**[AEKO](https://founder.relvor.org/projects/aeko-chain)**. Parts of the test network produced no blocks, so transactions never reached wallets or the explorer. I helped investigate it and restore block production and transaction confirmations, then worked on the native social features, explorer and CLI around it. It's built on Solana-derived tech; I didn't design the consensus. [Explorer](https://scan.aeko.online/)
+### Selected code
 
-**[SabiGo](https://founder.relvor.org/projects/sabi-ride)**. The ride service behind [Sabi Ride](https://www.sabiride.net/). I helped build its services for ride matching, shared and group trips, and dispatch, including location-aware assignment and recovering live updates after interruptions. Source is private.
+- **[Utomator](https://github.com/surdma/utomator):** Local-first Fastify and Playwright workflow runner gated by human approval, paired with a Groq-backed agent proposing schema-validated edits under step caps, loop guards, and per-user AES-256-GCM key encryption.
+- **[Festacol](https://github.com/surdma/festacol):** Timed school exam platform (Next.js, PostgreSQL) built for answer integrity: continuous persistence across refreshes and dropped connections, candidate access control, and grading. ([Preview](https://festacol.vercel.app/))
+- **[FlutterwaveDjango](https://github.com/surdma/FlutterWaveDjango):** Open-source Django integration library for Flutterwave card charges, transaction verification, OTP/PIN validation, transfers, and payouts. ([PyPI](https://pypi.org/project/flutterwavedjango/))
+- **[Path-Planning-Algorithms](https://github.com/surdma/Path-Planning-Algorithms):** From-scratch Python implementations of Dijkstra, A\*, RRT, and RRT\* with pathfinding demonstrations.
 
-**[Festacol](https://github.com/surdma/festacol)**. School exams where a refresh or a dropped connection shouldn't cost a student their answers. Answers save as they go and an interrupted attempt can be resumed. Still in development. [Preview](https://festacol.vercel.app/)
+### Core stack
 
-**[FlutterwaveDjango](https://github.com/surdma/FlutterWaveDjango)**. A Django library that wraps Flutterwave's SDK for card charges, verification, OTP/PIN steps and payouts behind one simpler interface. [PyPI](https://pypi.org/project/flutterwavedjango/)
-
-**[Laitstyles](https://founder.relvor.org/projects/laitstyles)**. Turning a storefront into a store a business can actually run: stock, orders, checkout recovery, refunds and records. In development.
-
-### Stack
-
-Python, TypeScript, Rust · Django, FastAPI, NestJS, Axum · PostgreSQL, Redis · WebSockets, RabbitMQ, Celery · Next.js, Flutter · Docker, Hetzner, Coolify
+**Languages:** Python · TypeScript · JavaScript · SQL · Dart  
+**Backend & APIs:** FastAPI · Django · NestJS · Fastify · Node.js · GraphQL · WebSockets · SSE  
+**AI & LLM Systems:** LangGraph · LangChain · Vercel AI SDK · Groq · OpenAI & Google APIs · Tool Calling · Structured Outputs · OCR  
+**Data & Queues:** PostgreSQL · PostGIS · Redis · MongoDB · Prisma · SQLAlchemy · BullMQ · Celery · RabbitMQ  
+**Security & Infra:** AWS KMS · AES-256-GCM (E2EE) · Better Auth · Docker · Linux · AWS · Hetzner · GitHub Actions · Playwright · Pytest
 
 ### Elsewhere
 
